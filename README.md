@@ -33,6 +33,7 @@
 
 # 🎉 News
 - **[2025-03-02]** Countdown-Code was accepted at ICLR 2026 SPOT Workshop! 🥳
+- **[2025-08-024]** Countdown-Code was accepted to EMNLP 2026 Main! 🥳
 
 ---
 
